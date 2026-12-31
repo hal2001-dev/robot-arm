@@ -20,7 +20,7 @@
 <p align="center">
   <a href="https://github.com/Source-Robotics/PAROL6-Desktop-robot-arm/releases/latest"><img src="https://img.shields.io/github/v/release/Source-Robotics/PAROL6-Desktop-robot-arm?style=flat-square&color=143952&label=release" alt="Release"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/hardware-CERN--OHL--S--2.0-143952?style=flat-square" alt="Hardware licence"></a>
-  <a href="PAROL6%20control%20board%20main%20software/LICENSE"><img src="https://img.shields.io/badge/firmware-GPL--3.0-143952?style=flat-square" alt="Firmware licence"></a>
+  <a href="control%20board%20main%20software/LICENSE"><img src="https://img.shields.io/badge/firmware-GPL--3.0-143952?style=flat-square" alt="Firmware licence"></a>
   <a href="https://discord.com/invite/prjUvjmGpZ"><img src="https://img.shields.io/discord/1072498136284667955?style=flat-square&logo=discord&logoColor=white&label=discord&color=292B37" alt="Discord"></a>
 </p>
 
@@ -55,7 +55,7 @@
 |---|---|
 | **Buy a kit or a built robot** | [source-robotics.com](https://source-robotics.com) |
 | **Build my own** | [BOM](BOM/) · [print files](STL/) · [print table](Print%20table/) · [building instructions](Building%20instructions/) · [build guide](https://docs.source-robotics.com/PAROL-docs/latest/build/) · [Youtube assembly guide](https://youtube.com/playlist?list=PLSueoDrBt5MMTL9O8qAWZiJrNIf8-29Qz&si=zenJnXpdX_KwfcyM) |
-| **Set it up and make it move** | [Quick start](https://docs.source-robotics.com/PAROL-docs/latest/quick-start/) · [control board firmware](PAROL6%20control%20board%20main%20software/) |
+| **Set it up and make it move** | [Quick start](https://docs.source-robotics.com/PAROL-docs/latest/quick-start/) · [control board firmware](control%20board%20main%20software/) |
 | **Program it** | [Commander software](https://github.com/Source-Robotics/PAROL-commander-software) ([tested PCs](https://github.com/Source-Robotics/PAROL-commander-software/blob/main/confirmed_working_systems.md)) · [Waldo Commander](https://github.com/Jepson2k/Waldo-Commander) (community) · [Python API](https://github.com/PCrnjak/PAROL6-python-API) ([legacy](https://github.com/PCrnjak/PAROL6-python-API-Alvar)) · [ROS 2 and MoveIt](https://github.com/Source-Robotics/PAROL6-ROS2-MOVEIT) |
 | **Simulate it** | [URDF and MuJoCo models](parol6_description/) |
 | **Add a gripper** | [SSG-48](https://github.com/Source-Robotics/SSG-48-adaptive-electric-gripper) · [MSG](https://github.com/Source-Robotics/MSG-compliant-AI-stepper-gripper) · [pneumatic and vacuum](https://docs.source-robotics.com/PAROL-docs/latest/end-effectors/) |
@@ -69,8 +69,8 @@
 | [`BOM`](BOM/) | the bill of materials, with a shop link and a reference image for every part |
 | [`Building instructions`](Building%20instructions/) | the assembly manual (PDF) and its notes |
 | [`Print table`](Print%20table/) | the print settings for each part |
-| [`PAROL6 control board main software`](PAROL6%20control%20board%20main%20software/) | the control board firmware (PlatformIO) |
-| [`PAROL6 control board test code`](PAROL6%20control%20board%20test%20code/) | the board's test firmware |
+| [`control board main software`](control%20board%20main%20software/) | the control board firmware (PlatformIO) |
+| [`control board test code`](control%20board%20test%20code/) | the board's test firmware |
 | [`parol6_description`](parol6_description/) | the URDF and MuJoCo models, from [robot_descriptions](https://github.com/Source-Robotics/robot_descriptions) |
 | [`Extras`](Extras/) | Leap Motion hand control |
 
@@ -104,8 +104,8 @@ Ask in [Discussions](https://github.com/orgs/Source-Robotics/discussions), chat 
 
 The hardware, everything in this repository except the firmware, is under the
 [CERN Open Hardware Licence Version 2 - Strongly Reciprocal](LICENSE) (CERN-OHL-S-2.0): the STL files, the BOM, the
-building instructions, the print table and the robot models. The firmware in `PAROL6 control board main software` and
-`PAROL6 control board test code` is under [GPL-3.0](PAROL6%20control%20board%20main%20software/LICENSE), and the
+building instructions, the print table and the robot models. The firmware in `control board main software` and
+`control board test code` is under [GPL-3.0](control%20board%20main%20software/LICENSE), and the
 libraries in their `lib` folders keep their own licences. Until 4 November 2026 the whole repository was under GPL-3.0.
 
 ## Versions

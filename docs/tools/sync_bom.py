@@ -50,7 +50,8 @@ HEADER = """# Bill of materials
 
 
 def find_repo(arg: str | None) -> Path:
-    candidates = [arg, os.environ.get("PAROL6_DIR"), ROOT.parent / "PAROL6-Desktop-robot-arm",
+    candidates = [arg, os.environ.get("PAROL6_DIR"), ROOT.parent / "Desktop-robot-arm",
+                  ROOT.parent / "PAROL6-Desktop-robot-arm",
                   ROOT.parent.parent / "projects" / "PAROL6-Desktop-robot-arm"]
     for c in candidates:
         if c and (Path(c) / "BOM" / "README.md").exists():
