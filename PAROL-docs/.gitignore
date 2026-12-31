@@ -1,0 +1,12 @@
+# MkDocs build output
+site/
+
+# MkDocs Material cache (social cards)
+.cache/
+
+# Virtual environments
+venv/
+.venv/
+
+# Python bytecode (the build hook and the tools)
+__pycache__/
