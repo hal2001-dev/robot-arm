@@ -26,7 +26,7 @@ MARGIN = 24           # px of white kept around the table
 
 
 def find_repo(arg: str | None) -> Path:
-    for c in (arg, os.environ.get("PAROL6_DIR"), ROOT.parent / "Desktop-robot-arm",
+    for c in (arg, os.environ.get("PAROL6_DIR"), ROOT.parent / "desktop-robot-arm",
               ROOT.parent / "PAROL6-Desktop-robot-arm",
               ROOT.parent.parent / "projects" / "PAROL6-Desktop-robot-arm"):
         if c and (Path(c) / PDF).exists():
